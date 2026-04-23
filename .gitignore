@@ -1,0 +1,24 @@
+﻿# Vivado generated files
+*.jou
+*.log
+*.str
+*.vdi
+.Xil/
+*.xpr
+*.bit
+*.ltx
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.gen/
+*.srcs/
+*.sdk/
+*.hbs/
+*.wcfg
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
